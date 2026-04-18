@@ -1,1 +1,0 @@
-# jmeter-parabank-load-test
